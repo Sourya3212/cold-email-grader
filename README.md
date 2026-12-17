@@ -64,3 +64,4 @@ Sourya Bhattarai, email deliverability.
 
 - Live: https://sourya3212.github.io/cold-email-grader/
 - LinkedIn: https://www.linkedin.com/in/sourya-bhattarai/
+- Website: https://souryabhattarai.com.np/
